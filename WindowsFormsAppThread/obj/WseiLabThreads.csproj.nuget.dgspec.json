@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\matmi\\Downloads\\Lab7\\WindowsFormsAppThread\\WseiLabThreads.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\matmi\\Downloads\\Lab7\\WindowsFormsAppThread\\WseiLabThreads.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\matmi\\Downloads\\Lab7\\WindowsFormsAppThread\\WseiLabThreads.csproj",
+        "projectName": "WindowsFormsAppThread",
+        "projectPath": "C:\\Users\\matmi\\Downloads\\Lab7\\WindowsFormsAppThread\\WseiLabThreads.csproj",
+        "packagesPath": "C:\\Users\\matmi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\matmi\\Downloads\\Lab7\\WindowsFormsAppThread\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "configFilePaths": [
+          "C:\\Users\\matmi\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net481": {
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

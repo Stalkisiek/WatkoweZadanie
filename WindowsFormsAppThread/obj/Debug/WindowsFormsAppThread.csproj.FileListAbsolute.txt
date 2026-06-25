@@ -1,0 +1,10 @@
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\bin\Debug\WindowsFormsAppThread.exe.config
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\bin\Debug\WindowsFormsAppThread.exe
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\bin\Debug\WindowsFormsAppThread.pdb
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.csprojAssemblyReference.cache
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.Form1.resources
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.Properties.Resources.resources
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.csproj.GenerateResource.cache
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.csproj.CoreCompileInputs.cache
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.exe
+C:\Users\mmiet\source\repos\WindowsFormsAppThread\WindowsFormsAppThread\obj\Debug\WindowsFormsAppThread.pdb
